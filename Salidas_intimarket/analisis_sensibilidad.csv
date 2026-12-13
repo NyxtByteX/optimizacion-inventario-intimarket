@@ -1,0 +1,4 @@
+Escenario,Incremento_Demanda (%),Estado_CBC,Reposicion_Total,Combinaciones_Con_Reposicion,Restricciones_Incumplidas,Excedente_Total,Variacion_Absoluta,Variacion_Porcentual (%)
+Escenario Base,0,Optimal,930,92,0,71.24,0,0.0
+Demanda +10%,10,Optimal,3739,100,0,49.67,2809,302.04
+Demanda +20%,20,Optimal,6574,100,0,54.09,5644,606.88
